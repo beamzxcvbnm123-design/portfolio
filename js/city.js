@@ -14,10 +14,10 @@
   const SIGNS = [
     { text: "DESIGN", side: 1, d: 0.285, up: 0.24, size: 14, color: "#ff2b4a", vertical: true },
     { text: "CODE", side: -1, d: 0.19, up: 0.31, size: 17, color: "#ff2b4a" },
-    { text: "กราฟิก", side: 1, d: 0.14, up: 0.23, size: 14, color: "#24d6b0" },
+    { text: "กราฟิก", side: 1, d: 0.14, up: 0.265, size: 14, color: "#24d6b0" },
     { text: "WEB", side: -1, d: 0.065, up: 0.24, size: 9, color: "#ff4fa0", vertical: true, wideOnly: true },
-    { text: "เปิดรับงาน", side: 1, d: 0.17, up: 0.03, size: 12, color: "#ff7a3c", wideOnly: true },
-    { text: "UX", side: 1, d: 0.085, up: 0.36, size: 9, color: "#5aa9ff", vertical: true },
+    { text: "เปิดรับงาน", side: 1, d: 0.1, up: 0.125, size: 12, color: "#ff7a3c", wideOnly: true },
+    { text: "UX", side: 1, d: 0.07, up: 0.375, size: 9, color: "#5aa9ff", vertical: true },
   ];
 
   const root = document.createElement("div");
